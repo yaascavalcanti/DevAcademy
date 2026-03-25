@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>DevAcademy</title>
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body>
+    <div class="conteinar">
+      <div id="message-box"></div>
+
+      <div id="login-section">
+
+        <h1>Login</h1>
+
+
+        <form id="login-form">
+          <div class="form-group">
+            <label for="login-email">E-mail:</label>
+            <input
+              type="email"
+              id="login-email"
+              required
+              placeholder="seu@email.com"
+            />
+          </div>
+          <div class="form-group">
+            <label for="login-password">Senha:</label>
+            <input
+              type="password"
+              id="login-password"
+              required
+              placeholder="******"
+            />
+          </div>
+
+          <button type="submit" id="loginBtn" >Enviar</button>
+        </form>
+        <div class="navlink-container">
+          <p>Não tem uma conta? <a href="register.html">Registrar-se</a></p>
+        </div>
+
+      </div>
+
+      <div id="dashboard-section" class="hiden">
+        <h2>Painel Protegido</h2>
+        <p>Olá, voce esta logado!</p>
+        <button id="fectch-data-btn" class="btn-outline">Buscar Dados</button>
+        <div id="api-data" class="api-data-box"></div>
+        <button id="logout-btn">Sair</button>
+      </div>
+
+    </div>
+
+    <script src="script.js" defer></script>
+  </body>
+</html>
